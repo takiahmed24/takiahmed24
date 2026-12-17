@@ -1,6 +1,6 @@
 ## Hi, I'm Muhammad Taki Ahmed
 
-CSE student at AIUB in Dhaka, Bangladesh. I build web apps, online stores and mobile games,
+CSE student at AIUB, Bangladesh. I build web apps, online stores and mobile games,
 and I like taking a project all the way from the first sketch to a live release.
 
 ### Things I've built
